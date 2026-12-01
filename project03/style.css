@@ -1,0 +1,297 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+}
+
+header {
+    background: linear-gradient(135deg, #0f172a, #2563eb);
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+header p {
+    margin-bottom: 0;
+    font-size: 17px;
+    color: #dbeafe;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+.stat-card,
+.product-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.stat-card:hover,
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12) !important;
+}
+
+.stat-card {
+    border-bottom: 4px solid #2563eb;
+}
+
+.stat-card h5 {
+    font-size: 16px;
+    color: #64748b;
+}
+
+#totalProducts,
+#totalCategories,
+#averagePrice {
+    color: #2563eb;
+    font-size: 32px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.filter-section {
+    background-color: #ffffff;
+}
+
+.form-label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #475569;
+}
+
+.form-control,
+.form-select {
+    border-radius: 8px;
+    padding: 11px;
+    border: 1px solid #d1d5db;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+section h2 {
+    font-size: 26px;
+    font-weight: bold;
+    color: #1e293b;
+}
+
+.product-card {
+    height: 100%;
+    overflow: hidden;
+    background-color: white;
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    padding: 20px;
+    background-color: white;
+}
+
+.product-card .card-body {
+    display: flex;
+    flex-direction: column;
+    padding: 18px;
+}
+
+.product-title {
+    font-size: 16px;
+    font-weight: bold;
+    color: #1e293b;
+    min-height: 48px;
+    line-height: 1.5;
+}
+
+.product-category {
+    font-size: 13px;
+    color: #64748b;
+    text-transform: capitalize;
+    margin-bottom: 8px;
+}
+
+.product-price {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2563eb;
+    margin-bottom: 8px;
+}
+
+.product-rating {
+    color: #b45309;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 15px;
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+}
+
+.btn-outline-primary {
+    border-radius: 8px;
+    padding: 11px;
+}
+
+.details-btn {
+    width: 100%;
+    margin-top: auto;
+}
+
+#loadingMessage {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+#resultCount {
+    font-size: 14px;
+}
+
+.chart-card {
+    height: 100%;
+}
+
+.chart-card h5 {
+    font-weight: bold;
+    color: #475569;
+    margin-bottom: 20px;
+}
+
+.chart-container {
+    position: relative;
+    height: 300px;
+    width: 100%;
+}
+
+#modalImage {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    padding: 20px;
+}
+
+#modalCategory {
+    text-transform: capitalize;
+    color: #64748b;
+}
+
+#modalRating {
+    color: #b45309;
+    font-weight: bold;
+}
+
+#modalDescription {
+    line-height: 1.7;
+    color: #475569;
+}
+
+.modal-content {
+    border: none;
+    border-radius: 15px;
+}
+
+.modal-title {
+    font-weight: bold;
+    color: #1e293b;
+}
+
+.empty-state {
+    background-color: #ffffff;
+    padding: 40px 20px;
+    border-radius: 12px;
+    text-align: center;
+    color: #64748b;
+}
+
+footer {
+    background-color: #0f172a;
+    padding: 30px 20px;
+}
+
+footer h5 {
+    margin-bottom: 15px;
+}
+
+footer p {
+    margin: 7px 0;
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+footer a {
+    color: #93c5fd;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+@media (max-width: 576px) {
+    header {
+        padding: 30px 15px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    .product-card img {
+        height: 180px;
+    }
+
+    section h2 {
+        font-size: 21px;
+    }
+
+    .chart-container {
+        height: 260px;
+    }
+
+    #modalImage {
+        height: 220px;
+    }
+
+    #resultCount {
+        font-size: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .stat-card,
+    .product-card {
+        transition: none;
+    }
+
+    .stat-card:hover,
+    .product-card:hover {
+        transform: none;
+    }
+}
